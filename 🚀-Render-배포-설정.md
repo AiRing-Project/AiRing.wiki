@@ -1,4 +1,6 @@
 # 🌱 AiRing Backend ![Render Web Services Instance Badge](https://img.shields.io/badge/🌐%20Web%20Services-682699) ![Instance Runtime Badge](https://img.shields.io/badge/🐋%20Docker-1D63ED)
+> https://airing-s7z0.onrender.com
+
 ## Settings
 ### General
 ||Value|
@@ -54,6 +56,8 @@
 # 🤖 AiRing AI Server ![Render Web Services Instance Badge](https://img.shields.io/badge/🌐%20Web%20Services-682699) ![Instance Runtime Badge](https://img.shields.io/badge/🐍%20Python%203-306998)
 > [!Note]
 > Free instances는 512MB memory limit이 있어서 model을 로드하려면 업그레이드가 필수 ⇒ 비용 문제로 배포 중단
+
+> https://airing-ai.onrender.com
 
 ## Settings
 ### General
