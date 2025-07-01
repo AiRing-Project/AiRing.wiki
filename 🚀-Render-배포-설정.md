@@ -35,6 +35,9 @@
 |JWT_SECRET_KEY|your-secret-key|
 
 # 🛢️ PostgreSQL Database ![Render Web Services Instance Badge](https://img.shields.io/badge/🐘%20PostgreSQL%2016-336791)
+> [!Note]
+> Free Plan은 30일 limit이 존재 ⇒ 비용 문제로 운영 중단
+
 ## Settings
 ### General
 ||Value|
@@ -49,6 +52,9 @@
 |Instance Type|Basic-256mb<br>256 MB RAM<br>0.1 CPU<br>1 GB Storage|
 
 # 🤖 AiRing AI Server ![Render Web Services Instance Badge](https://img.shields.io/badge/🌐%20Web%20Services-682699) ![Instance Runtime Badge](https://img.shields.io/badge/🐍%20Python%203-306998)
+> [!Note]
+> Free instances는 512MB memory limit이 있어서 model을 로드하려면 업그레이드가 필수 ⇒ 비용 문제로 배포 중단
+
 ## Settings
 ### General
 ||Value|
