@@ -1,4 +1,7 @@
 # 🌱 AiRing Backend ![Render Web Services Instance Badge](https://img.shields.io/badge/🌐%20Web%20Services-682699) ![Instance Runtime Badge](https://img.shields.io/badge/🐋%20Docker-1D63ED)
+> [!Note]
+> 비용 문제로 운영 중단
+
 > https://airing-s7z0.onrender.com
 
 ## Settings
